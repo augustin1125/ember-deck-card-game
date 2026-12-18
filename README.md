@@ -1,5 +1,11 @@
 # Ember Deck — Roguelike Card Battle
 
+[![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+![rank](https://make.fun/badge/best-card-game-20261218-0000/augustin1125/ember-deck-card-game/rank.svg)
+![reward](https://make.fun/badge/best-card-game-20261218-0000/augustin1125/ember-deck-card-game/reward.svg)
+
+Entry for the make.fun bounty: https://make.fun/bounty/best-card-game-20261218-0000
+
 ![Ember Deck](screenshots/01-battle.jpg)
 
 A complete, original, offline roguelike card game for desktop browsers.
