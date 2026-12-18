@@ -28,3 +28,25 @@ Assistant: Playwright opened game, zero errors, played cards, reward and victory
 
 ## Round 6 — submission prep
 User approved creating repository and submitting. Assistant copied vendor/makefun-game.ts unchanged from kit, added MIT LICENSE, README, transcripts.
+
+## Round 7 — playtest iteration (2026-12-18 afternoon)
+User playtested and directed: anime character art with transparent cutouts, shield badge with block value, distinct SFX per element, heal particles, damage numbers on the side hit, codex for cards/monsters, settings, pause.
+Assistant implemented each and screenshot-verified.
+
+## Round 8 — depth systems
+User: add branching routes, relics, card upgrades, element combos, more cards with fixed pool limits, hand limit, burn overflow, minions+boss per floor, energy starting 5 growing +1/turn.
+Assistant: 20 cards, pool limits, hand limit 7, routes (elite/shop/event), relics, upgrades, weakness/combo, 15 battles.
+
+## Round 9 — dice and balance
+User: 3D dice roll on end turn determines draw, pick-to-keep when over hand limit, dice sound synced, cards dim while locked, monsters gain armor per turn scaling with floor, harder balance.
+Assistant implemented CSS 3D dice, lock/dim logic, enemy armor, simulated random vs thoughtful play (25% vs 60% clear).
+
+## Round 10 — final sync
+User approved submission. Assistant synced main.ts to final game/index.html, rebuilt twice with identical SHA256, retook 4 screenshots (battle/title/victory/defeat), updated README and bundle.
+Code excerpt:
+```ts
+// Ember Deck — deterministic offline build. Node standard library only.
+import { mkdirSync, writeFileSync } from "node:fs";
+const out = join(dirname(fileURLToPath(import.meta.url)), "game", "index.html");
+writeFileSync(out, html);
+```
